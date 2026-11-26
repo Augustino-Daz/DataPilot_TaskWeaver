@@ -1,0 +1,37 @@
+{
+  "run_id": "be0f0899d10b4eb1a99f79e0b93c96fa",
+  "summary": "sum của Sales: 10 nhóm kết quả trên 51290 dòng hợp lệ. Nhóm có kết quả lớn nhất là Apple Smart Phone, Full Size, giá trị 86,935.78.",
+  "notes": [
+    "Loại 0 dòng thiếu Sales; không tự điền số 0.",
+    "Loại 0 dòng thiếu cột nhóm Product Name.",
+    "Sắp xếp giảm dần theo sum_Sales.",
+    "Chọn top 10 trên tổng số 3788 nhóm."
+  ],
+  "spec": {
+    "operation": "aggregate",
+    "value": "Sales",
+    "group": "Product Name",
+    "aggregation": "sum",
+    "top_n": 10,
+    "sort_desc": true,
+    "chart": "barh"
+  },
+  "question": "\"Hãy thực hiện phân tích toàn diện bộ dữ liệu đã tải lên. Bao gồm tổng quan dữ liệu, kiểm tra chất lượng dữ liệu, thống kê doanh thu, phân tích theo quốc gia và sản phẩm, tạo biểu đồ minh họa, đưa ra nhận xét và đề xuất giải pháp cải thiện hiệu quả kinh doanh. Hãy tổng hợp tất cả kết quả thành một báo cáo hoàn chỉnh.' (chỉ trong top 10 thôi)",
+  "created_at": "19:56:53",
+  "source_file": "Copy of Global Superstore.xlsx",
+  "input_rows": 51290,
+  "input_columns": 24,
+  "rows": 10,
+  "columns": 2,
+  "result_kind": "aggregate",
+  "csv_separator": ";",
+  "chart_created": true,
+  "chart_requested": true,
+  "seconds": 0.4984,
+  "artifacts": [
+    "result.xlsx",
+    "result.csv",
+    "report.html",
+    "chart.png"
+  ]
+}

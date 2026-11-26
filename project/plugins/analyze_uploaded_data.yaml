@@ -1,0 +1,32 @@
+name: analyze_uploaded_data
+enabled: true
+required: true
+plugin_only: true
+description: >-
+  Analyze the user uploaded table and create CSV, HTML report and optional chart.
+  Use operation profile for column-quality summary; rows to export original records
+  with every column (maximum 1000 rows; filter first if larger); aggregate to compute
+  numeric values. For any chart request use aggregate and an explicit chart type.
+  Never use profile instead of a requested chart. Ask for clarification if needed.
+  Exports contain real result values in XLSX and CSV; images only for aggregate charts.
+  Pass a JSON string with these fields: operation (profile, rows or aggregate), value
+  (exact numeric column name), group (exact group column name or null),
+  aggregation (sum, mean, min, max, count), period (none, day, month, year),
+  chart (none, bar, barh, line, pie, scatter; use barh for horizontal bar/ranking charts),
+  drop_duplicates (boolean, default false), optional sort_desc (boolean, true to sort groups descending by value),
+  optional top_n (integer 1..1000, keep top N groups sorted descending BEFORE group/chart limits, e.g. top_n: 10 for top 10 countries or products),
+  optional date_format (Python strptime pattern), and optional filters (list of
+  objects with column, operator eq/contains/gt/lt, value). Do not invent columns.
+  Date aggregation requires unambiguous ISO dates or explicit date_format.
+  Only use drop_duplicates when the user requests it. Missing numeric values
+  are excluded and reported; nonnumeric values cause an explicit error.
+parameters:
+  - name: spec_json
+    type: str
+    required: true
+    description: JSON analysis specification as described above.
+returns:
+  - name: result
+    type: str
+    description: JSON with exact computed summary, processing notes, run_id and artifact names.
+configurations: {}

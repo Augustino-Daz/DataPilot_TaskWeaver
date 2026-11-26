@@ -1,0 +1,13 @@
+-r requirements.txt
+openai>=1.42,<2
+pydantic>=2.8,<3
+python-dotenv>=1,<2
+injector>=0.21,<0.25
+ijson>=3.2,<4
+docker>=7,<8
+jsonschema>=4.20,<5
+tenacity>=8.2,<10
+ipykernel>=6.26,<7
+colorama>=0.4.6,<0.5
+scikit-learn>=1.2,<2
+seaborn>=0.13,<1

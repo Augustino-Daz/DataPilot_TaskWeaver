@@ -1,0 +1,25 @@
+{
+  "run_id": "c8a5960bb1dc42278f4987b9e595ad4b",
+  "summary": "Bảng có 51290 dòng, 24 cột, 41296 ô trống và 0 dòng trùng.",
+  "notes": [],
+  "spec": {
+    "operation": "profile"
+  },
+  "question": "\"Hãy đọc và phân tích tổng quan bộ dữ liệu tôi vừa tải lên. Cho biết số lượng dòng, số lượng cột, tên các thuộc tính và kiểu dữ liệu của từng cột.\"",
+  "created_at": "18:13:00",
+  "source_file": "Copy of Global Superstore.xlsx",
+  "input_rows": 51290,
+  "input_columns": 24,
+  "rows": 24,
+  "columns": 3,
+  "result_kind": "profile",
+  "csv_separator": ";",
+  "chart_created": false,
+  "chart_requested": false,
+  "seconds": 1.096,
+  "artifacts": [
+    "result.xlsx",
+    "result.csv",
+    "report.html"
+  ]
+}

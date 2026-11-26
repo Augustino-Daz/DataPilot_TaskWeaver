@@ -1,0 +1,31 @@
+{
+  "run_id": "b052c0014e5346499eb522c3a9d9d442",
+  "summary": "sum của Sales: 17 nhóm kết quả trên 51290 dòng hợp lệ. Nhóm có kết quả lớn nhất là Phones, giá trị 1,706,824.14.",
+  "notes": [
+    "Loại 0 dòng thiếu Sales; không tự điền số 0.",
+    "Loại 0 dòng thiếu cột nhóm Sub-Category."
+  ],
+  "spec": {
+    "operation": "aggregate",
+    "value": "Sales",
+    "group": "Sub-Category",
+    "aggregation": "sum"
+  },
+  "question": "\"Hãy phân tích doanh thu theo từng quốc gia, sắp xếp theo thứ tự giảm dần và xác định quốc gia có doanh thu cao nhất.\" Một số yêu cầu bổ sung: • Thống kê tổng doanh thu. • Tìm 10 sản phẩm có doanh thu cao nhất. • Phân tích doanh thu theo từng tháng. • So sánh số lượng sản phẩm bán ra của top 10 quốc gia.",
+  "created_at": "19:05:57",
+  "source_file": "Copy of Global Superstore.xlsx",
+  "input_rows": 51290,
+  "input_columns": 24,
+  "rows": 17,
+  "columns": 2,
+  "result_kind": "aggregate",
+  "csv_separator": ";",
+  "chart_created": false,
+  "chart_requested": false,
+  "seconds": 0.2696,
+  "artifacts": [
+    "result.xlsx",
+    "result.csv",
+    "report.html"
+  ]
+}

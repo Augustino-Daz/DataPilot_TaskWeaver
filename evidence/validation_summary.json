@@ -1,0 +1,32 @@
+{
+  "revision": "Upload-only chat; 2026-10-22",
+  "checked_at": "2026-10-22T13:40:29.530618+00:00",
+  "unit_and_UI_tests": {
+    "passed": 53,
+    "failed": 0,
+    "scope": "Synthetic temporary Excel/CSV fixtures; no default dataset"
+  },
+  "checked": [
+    "multi-sheet Excel",
+    "selectable header row",
+    "all columns and values retained",
+    "CSV comma and semicolon",
+    "XLSX/CSV export value and shape roundtrip",
+    "nonempty PNG",
+    "empty result blocked",
+    "chart requested but omitted rejected",
+    "clear conversation and reset context",
+    "source change clears old results",
+    "503 display"
+  ],
+  "framework_direct_plugin": "passed; 2 months with totals 170 and 40, XLSX/CSV and PNG created",
+  "Gemini_live_API": "not_run: no API key supplied",
+  "CES_kernel": "not run in this revision",
+  "user_original_excel": "not provided; exact original failure not reproduced",
+  "removed": [
+    "manual analysis UI",
+    "offline rule demo",
+    "UCI data",
+    "UCI preparation script"
+  ]
+}

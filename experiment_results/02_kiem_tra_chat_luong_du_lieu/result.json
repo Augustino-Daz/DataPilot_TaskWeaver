@@ -1,0 +1,25 @@
+{
+  "run_id": "9fb6e73dddb94f9ead3a38ad266ef6d9",
+  "summary": "Bảng có 51290 dòng, 24 cột, 41296 ô trống và 0 dòng trùng.",
+  "notes": [],
+  "spec": {
+    "operation": "profile"
+  },
+  "question": "\"Hãy kiểm tra bộ dữ liệu hiện tại, xác định số lượng giá trị bị thiếu, số bản ghi trùng lặp và những giá trị bất thường. Đưa ra đề xuất xử lý phù hợp.\"",
+  "created_at": "17:38:12",
+  "source_file": "Copy of Global Superstore.xlsx",
+  "input_rows": 51290,
+  "input_columns": 24,
+  "rows": 24,
+  "columns": 3,
+  "result_kind": "profile",
+  "csv_separator": ";",
+  "chart_created": false,
+  "chart_requested": false,
+  "seconds": 1.1263,
+  "artifacts": [
+    "result.xlsx",
+    "result.csv",
+    "report.html"
+  ]
+}

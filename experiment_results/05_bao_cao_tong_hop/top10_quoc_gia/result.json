@@ -1,0 +1,37 @@
+{
+  "run_id": "af43cbbca8bb4befbc66bd2267befeaf",
+  "summary": "sum của Sales: 10 nhóm kết quả trên 51290 dòng hợp lệ. Nhóm có kết quả lớn nhất là United States, giá trị 2,297,200.86.",
+  "notes": [
+    "Loại 0 dòng thiếu Sales; không tự điền số 0.",
+    "Loại 0 dòng thiếu cột nhóm Country.",
+    "Sắp xếp giảm dần theo sum_Sales.",
+    "Chọn top 10 trên tổng số 147 nhóm."
+  ],
+  "spec": {
+    "operation": "aggregate",
+    "value": "Sales",
+    "group": "Country",
+    "aggregation": "sum",
+    "top_n": 10,
+    "sort_desc": true,
+    "chart": "barh"
+  },
+  "question": "\"Hãy thực hiện phân tích toàn diện bộ dữ liệu đã tải lên. Bao gồm tổng quan dữ liệu, kiểm tra chất lượng dữ liệu, thống kê doanh thu, phân tích theo quốc gia và sản phẩm, tạo biểu đồ minh họa, đưa ra nhận xét và đề xuất giải pháp cải thiện hiệu quả kinh doanh. Hãy tổng hợp tất cả kết quả thành một báo cáo hoàn chỉnh.' (chỉ trong top 10 thôi)",
+  "created_at": "19:56:46",
+  "source_file": "Copy of Global Superstore.xlsx",
+  "input_rows": 51290,
+  "input_columns": 24,
+  "rows": 10,
+  "columns": 2,
+  "result_kind": "aggregate",
+  "csv_separator": ";",
+  "chart_created": true,
+  "chart_requested": true,
+  "seconds": 1.1274,
+  "artifacts": [
+    "result.xlsx",
+    "result.csv",
+    "report.html",
+    "chart.png"
+  ]
+}

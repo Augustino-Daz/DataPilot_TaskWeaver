@@ -1,0 +1,13 @@
+TaskWeaver is running in the `local` mode. This implies that the code execution service will run on the same machine as the TaskWeaver server. For better security, it is recommended to run the code execution service in the `container` mode. More information can be found in the documentation (https://microsoft.github.io/TaskWeaver/docs/code_execution/).
+no registry for loading plugin
+{
+  "framework_initialization": "passed",
+  "session_initialization": "passed",
+  "real_plugin_direct_call": "passed",
+  "exported_rows": 2,
+  "exported_columns": 2,
+  "csv_xlsx_png": "passed",
+  "live_Gemini": "not run; no API key supplied",
+  "CES_kernel": "not included in this direct-call test",
+  "scope": "Temporary synthetic workbook data only; no app default dataset"
+}

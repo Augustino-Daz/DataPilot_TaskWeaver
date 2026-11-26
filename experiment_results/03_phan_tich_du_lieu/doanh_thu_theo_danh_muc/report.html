@@ -1,0 +1,34 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><title>Báo cáo phân tích dữ liệu</title>
+<style>body{font:16px/1.6 Arial;margin:40px auto;max-width:1000px;padding:24px;color:#172033}table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:9px;border:1px solid #cbd5e1;text-align:left}th{background:#eff6ff}img{max-width:100%}pre{white-space:pre-wrap}@media print{body{margin:0}}</style>
+<h1>Báo cáo phân tích dữ liệu</h1><p><b>File</b>: Copy of Global Superstore.xlsx</p>
+<p><b>Yêu cầu</b>: &quot;Hãy phân tích doanh thu theo từng quốc gia, sắp xếp theo thứ tự giảm dần và xác định quốc gia có doanh thu cao nhất.&quot; Một số yêu cầu bổ sung: • Thống kê tổng doanh thu. • Tìm 10 sản phẩm có doanh thu cao nhất. • Phân tích doanh thu theo từng tháng. • So sánh số lượng sản phẩm bán ra của top 10 quốc gia.</p><h2>Kết quả</h2><p>sum của Sales: 3 nhóm kết quả trên 51290 dòng hợp lệ. Nhóm có kết quả lớn nhất là Technology, giá trị 4,744,557.50.</p>
+<h2>Xử lý dữ liệu</h2><ul><li>Loại 0 dòng thiếu Sales; không tự điền số 0.</li><li>Loại 0 dòng thiếu cột nhóm Category.</li></ul>
+<h2>Bảng kết quả</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Category</th>
+      <th>sum_Sales</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Furniture</td>
+      <td>4.110874e+06</td>
+    </tr>
+    <tr>
+      <td>Office Supplies</td>
+      <td>3.787070e+06</td>
+    </tr>
+    <tr>
+      <td>Technology</td>
+      <td>4.744557e+06</td>
+    </tr>
+  </tbody>
+</table><h2>Kế hoạch đã thực thi</h2>
+<pre>{
+  &quot;operation&quot;: &quot;aggregate&quot;,
+  &quot;value&quot;: &quot;Sales&quot;,
+  &quot;group&quot;: &quot;Category&quot;,
+  &quot;aggregation&quot;: &quot;sum&quot;
+}</pre>
+<p>Nhận xét được tạo từ số liệu đã tính. Các kết quả mô tả không chứng minh quan hệ nhân quả.</p></html>

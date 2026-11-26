@@ -1,0 +1,90 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><title>Báo cáo phân tích dữ liệu</title>
+<style>body{font:16px/1.6 Arial;margin:40px auto;max-width:1000px;padding:24px;color:#172033}table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:9px;border:1px solid #cbd5e1;text-align:left}th{background:#eff6ff}img{max-width:100%}pre{white-space:pre-wrap}@media print{body{margin:0}}</style>
+<h1>Báo cáo phân tích dữ liệu</h1><p><b>File</b>: Copy of Global Superstore.xlsx</p>
+<p><b>Yêu cầu</b>: &quot;Hãy phân tích doanh thu theo từng quốc gia, sắp xếp theo thứ tự giảm dần và xác định quốc gia có doanh thu cao nhất.&quot; Một số yêu cầu bổ sung: • Thống kê tổng doanh thu. • Tìm 10 sản phẩm có doanh thu cao nhất. • Phân tích doanh thu theo từng tháng. • So sánh số lượng sản phẩm bán ra của top 10 quốc gia.</p><h2>Kết quả</h2><p>sum của Sales: 17 nhóm kết quả trên 51290 dòng hợp lệ. Nhóm có kết quả lớn nhất là Phones, giá trị 1,706,824.14.</p>
+<h2>Xử lý dữ liệu</h2><ul><li>Loại 0 dòng thiếu Sales; không tự điền số 0.</li><li>Loại 0 dòng thiếu cột nhóm Sub-Category.</li></ul>
+<h2>Bảng kết quả</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Sub-Category</th>
+      <th>sum_Sales</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Accessories</td>
+      <td>7.492370e+05</td>
+    </tr>
+    <tr>
+      <td>Appliances</td>
+      <td>1.011064e+06</td>
+    </tr>
+    <tr>
+      <td>Art</td>
+      <td>3.720920e+05</td>
+    </tr>
+    <tr>
+      <td>Binders</td>
+      <td>4.619115e+05</td>
+    </tr>
+    <tr>
+      <td>Bookcases</td>
+      <td>1.466572e+06</td>
+    </tr>
+    <tr>
+      <td>Chairs</td>
+      <td>1.501682e+06</td>
+    </tr>
+    <tr>
+      <td>Copiers</td>
+      <td>1.509436e+06</td>
+    </tr>
+    <tr>
+      <td>Envelopes</td>
+      <td>1.709043e+05</td>
+    </tr>
+    <tr>
+      <td>Fasteners</td>
+      <td>8.324232e+04</td>
+    </tr>
+    <tr>
+      <td>Furnishings</td>
+      <td>3.855783e+05</td>
+    </tr>
+    <tr>
+      <td>Labels</td>
+      <td>7.340403e+04</td>
+    </tr>
+    <tr>
+      <td>Machines</td>
+      <td>7.790601e+05</td>
+    </tr>
+    <tr>
+      <td>Paper</td>
+      <td>2.442917e+05</td>
+    </tr>
+    <tr>
+      <td>Phones</td>
+      <td>1.706824e+06</td>
+    </tr>
+    <tr>
+      <td>Storage</td>
+      <td>1.127086e+06</td>
+    </tr>
+    <tr>
+      <td>Supplies</td>
+      <td>2.430742e+05</td>
+    </tr>
+    <tr>
+      <td>Tables</td>
+      <td>7.570419e+05</td>
+    </tr>
+  </tbody>
+</table><h2>Kế hoạch đã thực thi</h2>
+<pre>{
+  &quot;operation&quot;: &quot;aggregate&quot;,
+  &quot;value&quot;: &quot;Sales&quot;,
+  &quot;group&quot;: &quot;Sub-Category&quot;,
+  &quot;aggregation&quot;: &quot;sum&quot;
+}</pre>
+<p>Nhận xét được tạo từ số liệu đã tính. Các kết quả mô tả không chứng minh quan hệ nhân quả.</p></html>

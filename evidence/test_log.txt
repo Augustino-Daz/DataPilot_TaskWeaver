@@ -1,0 +1,63 @@
+test_ambiguous_date_rejected (test_engine.AnalyticsTests.test_ambiguous_date_rejected) ... ok
+test_artifacts_consistent (test_engine.AnalyticsTests.test_artifacts_consistent) ... ok
+test_bridge_config_selected_sheet (test_engine.AnalyticsTests.test_bridge_config_selected_sheet) ... ok
+test_csv_formula_protected (test_engine.AnalyticsTests.test_csv_formula_protected) ... ok
+test_csv_roundtrip (test_engine.AnalyticsTests.test_csv_roundtrip) ... ok
+test_duplicate_headers_after_strip (test_engine.AnalyticsTests.test_duplicate_headers_after_strip) ... ok
+test_empty_rejected (test_engine.AnalyticsTests.test_empty_rejected) ... ok
+test_excel_sheet (test_engine.AnalyticsTests.test_excel_sheet) ... ok
+test_explicit_date_format (test_engine.AnalyticsTests.test_explicit_date_format) ... ok
+test_file_limit (test_engine.AnalyticsTests.test_file_limit) ... ok
+test_filter (test_engine.AnalyticsTests.test_filter) ... ok
+test_filter_empty (test_engine.AnalyticsTests.test_filter_empty) ... ok
+test_framework_user_reply_key (test_engine.AnalyticsTests.test_framework_user_reply_key) ... ok
+test_infinity_rejected (test_engine.AnalyticsTests.test_infinity_rejected) ... ok
+test_invalid_column (test_engine.AnalyticsTests.test_invalid_column) ... ok
+test_mean (test_engine.AnalyticsTests.test_mean) ... ok
+test_missing_not_zero_filled (test_engine.AnalyticsTests.test_missing_not_zero_filled) ... ok
+test_month_aggregation (test_engine.AnalyticsTests.test_month_aggregation) ... ok
+test_negative_pie_rejected (test_engine.AnalyticsTests.test_negative_pie_rejected) ... ok
+test_no_silent_duplicate_removal (test_engine.AnalyticsTests.test_no_silent_duplicate_removal) ... ok
+test_nonnumeric_rejected (test_engine.AnalyticsTests.test_nonnumeric_rejected) ... ok
+test_png (test_engine.AnalyticsTests.test_png) ... ok
+test_profile (test_engine.AnalyticsTests.test_profile) ... ok
+test_report_html_escape (test_engine.AnalyticsTests.test_report_html_escape) ... ok
+test_semicolon_csv (test_engine.AnalyticsTests.test_semicolon_csv) ... ok
+test_sum_independent_expected (test_engine.AnalyticsTests.test_sum_independent_expected) ... ok
+test_unrecognized_spec_rejected (test_engine.AnalyticsTests.test_unrecognized_spec_rejected) ... ok
+test_unsupported_file (test_engine.AnalyticsTests.test_unsupported_file) ... ok
+test_adapter_forwards_to_sdk (test_gemini_bridge.GeminiBridgeTests.test_adapter_forwards_to_sdk) ... ok
+test_failed_worker_redacts_key_and_records_failed_attempt (test_gemini_bridge.GeminiBridgeTests.test_failed_worker_redacts_key_and_records_failed_attempt) ... ok
+test_finished_round_preserves_separate_trace (test_gemini_bridge.GeminiBridgeTests.test_finished_round_preserves_separate_trace) ... ok
+test_key_missing_does_not_start_process (test_gemini_bridge.GeminiBridgeTests.test_key_missing_does_not_start_process) ... ok
+test_planner_json_kept_and_unsupported_knobs_removed (test_gemini_bridge.GeminiBridgeTests.test_planner_json_kept_and_unsupported_knobs_removed) ... ok
+test_selected_sheet_project_has_no_key (test_gemini_bridge.GeminiBridgeTests.test_selected_sheet_project_has_no_key) ... ok
+test_tools_preserved_without_json_response_format (test_gemini_bridge.GeminiBridgeTests.test_tools_preserved_without_json_response_format) ... ok
+test_503_is_friendly_in_check (test_ui.InterfaceTests.test_503_is_friendly_in_check) ... 2026-10-22 09:38:32.543 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_chat_exports_real_table_and_clear_resets_context (test_ui.InterfaceTests.test_chat_exports_real_table_and_clear_resets_context) ... 2026-10-22 09:38:32.982 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_gemini_missing_key_is_readable_error (test_ui.InterfaceTests.test_gemini_missing_key_is_readable_error) ... 2026-10-22 09:38:33.622 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_no_upload_no_sample_no_builder (test_ui.InterfaceTests.test_no_upload_no_sample_no_builder) ... 2026-10-22 09:38:34.020 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_sheet_and_header_import_every_column (test_ui.InterfaceTests.test_sheet_and_header_import_every_column) ... 2026-10-22 09:38:34.275 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_503_message_exact_for_sdk_and_wrapped_errors (test_upload_exports.UploadExportTests.test_503_message_exact_for_sdk_and_wrapped_errors) ... ok
+test_changing_sheet_clears_old_context_and_outputs (test_upload_exports.UploadExportTests.test_changing_sheet_clears_old_context_and_outputs) ... ok
+test_chart_request_not_silently_replaced_with_profile (test_upload_exports.UploadExportTests.test_chart_request_not_silently_replaced_with_profile) ... ok
+test_clear_history_does_not_delete_results (test_upload_exports.UploadExportTests.test_clear_history_does_not_delete_results) ... ok
+test_comma_csv_supported (test_upload_exports.UploadExportTests.test_comma_csv_supported) ... ok
+test_csv_separator_override_and_quotes (test_upload_exports.UploadExportTests.test_csv_separator_override_and_quotes) ... ok
+test_empty_export_is_rejected_without_partial_files (test_upload_exports.UploadExportTests.test_empty_export_is_rejected_without_partial_files) ... ok
+test_export_validation_failure_cleans_partial_files (test_upload_exports.UploadExportTests.test_export_validation_failure_cleans_partial_files) ... ok
+test_header_only_rejected (test_upload_exports.UploadExportTests.test_header_only_rejected) ... ok
+test_monthly_xlsx_csv_and_nonempty_png (test_upload_exports.UploadExportTests.test_monthly_xlsx_csv_and_nonempty_png) ... ok
+test_multiple_sheets_and_header_row (test_upload_exports.UploadExportTests.test_multiple_sheets_and_header_row) ... ok
+test_rows_export_keeps_all_columns_and_records (test_upload_exports.UploadExportTests.test_rows_export_keeps_all_columns_and_records) ... ok
+test_snapshot_preserves_excel_values_and_dates (test_upload_exports.UploadExportTests.test_snapshot_preserves_excel_values_and_dates) ... ok
+
+----------------------------------------------------------------------
+Ran 53 tests in 3.174s
+
+OK

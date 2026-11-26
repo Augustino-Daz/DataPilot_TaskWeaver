@@ -1,0 +1,21 @@
+{
+  "llm.api_type": "openai",
+  "llm.api_base": "https://generativelanguage.googleapis.com/v1beta/openai/",
+  "llm.api_key": "INJECTED_AT_RUNTIME",
+  "llm.model": "gemini-2.5-flash",
+  "llm.response_format": "json_object",
+  "llm.temperature": 0.0,
+  "session.roles": [
+    "planner",
+    "code_interpreter_plugin_only"
+  ],
+  "execution_service.kernel_mode": "local",
+  "planner.use_example": false,
+  "code_generator.use_example": false,
+  "telemetry.enabled": false,
+  "llm.openai.max_tokens": 8192,
+  "llm.openai.top_p": 1.0,
+  "code_generator.enable_auto_plugin_selection": false,
+  "planner.use_experience": false,
+  "tracing.enabled": false
+}

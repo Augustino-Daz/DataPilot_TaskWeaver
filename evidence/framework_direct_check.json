@@ -1,0 +1,11 @@
+{
+  "framework_initialization": "passed",
+  "session_initialization": "passed",
+  "real_plugin_direct_call": "passed",
+  "exported_rows": 2,
+  "exported_columns": 2,
+  "csv_xlsx_png": "passed",
+  "live_Gemini": "not run; no API key supplied",
+  "CES_kernel": "not included in this direct-call test",
+  "scope": "Temporary synthetic workbook data only; no app default dataset"
+}

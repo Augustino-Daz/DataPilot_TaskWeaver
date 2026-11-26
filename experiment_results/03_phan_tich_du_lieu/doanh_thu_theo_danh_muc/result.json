@@ -1,0 +1,31 @@
+{
+  "run_id": "ce1435ad80794c329b08968a49fc9855",
+  "summary": "sum của Sales: 3 nhóm kết quả trên 51290 dòng hợp lệ. Nhóm có kết quả lớn nhất là Technology, giá trị 4,744,557.50.",
+  "notes": [
+    "Loại 0 dòng thiếu Sales; không tự điền số 0.",
+    "Loại 0 dòng thiếu cột nhóm Category."
+  ],
+  "spec": {
+    "operation": "aggregate",
+    "value": "Sales",
+    "group": "Category",
+    "aggregation": "sum"
+  },
+  "question": "\"Hãy phân tích doanh thu theo từng quốc gia, sắp xếp theo thứ tự giảm dần và xác định quốc gia có doanh thu cao nhất.\" Một số yêu cầu bổ sung: • Thống kê tổng doanh thu. • Tìm 10 sản phẩm có doanh thu cao nhất. • Phân tích doanh thu theo từng tháng. • So sánh số lượng sản phẩm bán ra của top 10 quốc gia.",
+  "created_at": "19:05:55",
+  "source_file": "Copy of Global Superstore.xlsx",
+  "input_rows": 51290,
+  "input_columns": 24,
+  "rows": 3,
+  "columns": 2,
+  "result_kind": "aggregate",
+  "csv_separator": ";",
+  "chart_created": false,
+  "chart_requested": false,
+  "seconds": 0.3164,
+  "artifacts": [
+    "result.xlsx",
+    "result.csv",
+    "report.html"
+  ]
+}

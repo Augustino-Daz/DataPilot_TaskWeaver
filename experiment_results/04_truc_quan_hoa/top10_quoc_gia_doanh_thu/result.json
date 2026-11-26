@@ -1,0 +1,37 @@
+{
+  "run_id": "d7879721e0c941368ccebf82d8118b4b",
+  "summary": "sum của Sales: 10 nhóm kết quả trên 51290 dòng hợp lệ. Nhóm có kết quả lớn nhất là United States, giá trị 2,297,200.86.",
+  "notes": [
+    "Loại 0 dòng thiếu Sales; không tự điền số 0.",
+    "Loại 0 dòng thiếu cột nhóm Country.",
+    "Sắp xếp giảm dần theo sum_Sales.",
+    "Chọn top 10 trên tổng số 147 nhóm."
+  ],
+  "spec": {
+    "operation": "aggregate",
+    "value": "Sales",
+    "group": "Country",
+    "aggregation": "sum",
+    "chart": "barh",
+    "sort_desc": true,
+    "top_n": 10
+  },
+  "question": "\"Hãy tạo biểu đồ cột thể hiện doanh thu theo top 10 quốc gia và biểu đồ đường thể hiện xu hướng doanh thu theo thời gian. Giải thích những thông tin quan trọng có thể rút ra từ các biểu đồ.\" Các dạng biểu đồ được kiểm tra: • Biểu đồ cột: So sánh doanh thu giữa top 10 quốc gia. • Biểu đồ đường: Thể hiện xu hướng doanh thu theo thời gian. • Biểu đồ tròn: Thể hiện tỷ trọng doanh thu. • Biểu đồ thanh ngang: Xếp hạng các sản phẩm theo doanh thu.( chỉ 40 nhóm dữ liệu thôi)",
+  "created_at": "19:47:01",
+  "source_file": "Copy of Global Superstore.xlsx",
+  "input_rows": 51290,
+  "input_columns": 24,
+  "rows": 10,
+  "columns": 2,
+  "result_kind": "aggregate",
+  "csv_separator": ";",
+  "chart_created": true,
+  "chart_requested": true,
+  "seconds": 1.0801,
+  "artifacts": [
+    "result.xlsx",
+    "result.csv",
+    "report.html",
+    "chart.png"
+  ]
+}
