@@ -69,8 +69,6 @@ class CompatibleCompletions:
     def create(self,**kwargs): return self.completions.create(**compatible_arguments(kwargs))
 
 def patch_plugin_only_attachment():
-    """Upstream TaskWeaver (commit d44ddef) gọi AttachmentType.python nhưng enum không có thành viên này.
-    Ánh xạ nó sang reply_content (nơi bộ sinh code thường lưu mã). Chỉ là nhật ký, không đổi logic."""
     from taskweaver.memory.attachment import AttachmentType
     if hasattr(AttachmentType,"python"): return
     import taskweaver.code_interpreter.code_interpreter_plugin_only.code_interpreter_plugin_only as module
@@ -81,7 +79,6 @@ def patch_plugin_only_attachment():
     module.AttachmentType=CompatAttachmentType()
 
 def install_taskweaver_transport():
-    """Only replace transport knobs. Planner, tool parsing and kernel remain TaskWeaver."""
     patch_plugin_only_attachment()
     from taskweaver.llm.openai import OpenAIService
     def get_client(service):

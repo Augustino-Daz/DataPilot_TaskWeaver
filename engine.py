@@ -1,4 +1,3 @@
-"""Deterministic analytics shared by the UI, tests and TaskWeaver plugin."""
 from __future__ import annotations
 import base64
 import csv
@@ -78,7 +77,6 @@ def load_data(content: bytes, filename: str, sheet: str | int = 0,
     return validate_frame(frame)
 
 def validate_frame(frame):
-    # Remove fully blank records, without filling missing values or dropping populated columns.
     frame = frame.dropna(how='all').copy()
     if frame.empty or len(frame.columns) == 0:
         raise ValueError('Bảng chỉ có tiêu đề hoặc không có giá trị. Kiểm tra sheet, dòng tiêu đề; '
@@ -156,7 +154,6 @@ def analyze(df, spec):
         if period!="none":
             fmt=spec.get("date_format")
             if not fmt:
-                # ISO dates are unambiguous. Other formats must be selected explicitly.
                 if not pd.api.types.is_datetime64_any_dtype(work[group]) and not work[group].dropna().astype(str).str.match(r"^\d{4}-\d{2}-\d{2}").all():
                     raise ValueError("Ngày chưa theo ISO YYYY-MM-DD; chọn định dạng ngày cụ thể.")
             dates=pd.to_datetime(work[group],format=fmt,errors="coerce")
@@ -211,7 +208,6 @@ def analyze(df, spec):
     return result,text,notes,png
 
 def spreadsheet_safe(df):
-    # Prevent spreadsheet formula evaluation when an exported text cell starts with a formula marker.
     out=df.copy()
     for c in out.select_dtypes(include=["object","string"]).columns:
         out[c]=out[c].map(lambda v: "'"+v if isinstance(v,str) and v.lstrip().startswith(("=","+","-","@","\t","\r")) else v)
@@ -266,7 +262,6 @@ def run_analysis(df,spec,output_dir,filename='data.csv',question='Phân tích d�
     try:
         (folder/'result.csv').write_bytes(csv_bytes(table,csv_separator))
         safe.to_excel(folder/'result.xlsx',index=False,engine='openpyxl')
-        # Verify exported bytes contain the same complete matrix that was computed.
         actual=pd.read_csv(folder/'result.csv',sep=csv_separator,encoding='utf-8-sig',dtype=str,keep_default_na=False)
         expected=safe.fillna('').astype(str)
         if actual.shape!=expected.shape or actual.values.tolist()!=expected.values.tolist():

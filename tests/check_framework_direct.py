@@ -1,4 +1,3 @@
-"""Optional genuine TaskWeaver initialization and direct plugin check; no LLM/kernel."""
 import importlib.util
 import json
 import os

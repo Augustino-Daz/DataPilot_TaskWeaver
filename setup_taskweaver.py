@@ -1,4 +1,3 @@
-"""Install the pinned upstream framework in a local folder, without API keys."""
 from pathlib import Path
 import subprocess
 import sys

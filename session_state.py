@@ -1,4 +1,3 @@
-"""Session actions shared by Streamlit and focused UI tests."""
 from pathlib import Path
 import shutil
 
@@ -6,7 +5,6 @@ def clear_history(state):
     state['messages']=[]
     state['last_error']=''
     state['chat_generation']=state.get('chat_generation',0)+1
-    # Results already downloaded/generated remain available in their own tab.
 
 def clear_results(state, work):
     state['results']=[]

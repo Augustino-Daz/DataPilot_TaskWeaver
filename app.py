@@ -116,7 +116,6 @@ with chat_tab:
                 with st.spinner('TaskWeaver đang phân tích...'):
                     reply,trace=ask_taskweaver(question,df,work,GEMINI_BASE,model,history,timeout,api_key,
                                               filename=filename,csv_separator=csv_separator)
-                # Validate all result files before making a result available for download.
                 folders=trace.get('result_folders',[])
                 for folder in folders: read_result_table(folder)
                 st.session_state.results.extend(x for x in folders if x not in st.session_state.results)

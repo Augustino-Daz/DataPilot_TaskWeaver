@@ -1,4 +1,3 @@
-"""Run a real TaskWeaver experiment on a user-supplied file; no bundled dataset."""
 import argparse
 from datetime import datetime
 import json

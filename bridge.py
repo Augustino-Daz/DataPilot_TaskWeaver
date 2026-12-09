@@ -1,4 +1,3 @@
-"""Bounded real TaskWeaver agent process using Gemini."""
 import json
 import os
 from pathlib import Path
@@ -21,7 +20,6 @@ def prepare_project(workspace,df,question,base=GEMINI_BASE,model=DEFAULT_MODEL,
     work=Path(workspace); work.mkdir(parents=True,exist_ok=True); project=work/"project"
     if project.exists(): shutil.rmtree(project)
     shutil.copytree(ROOT/"project",project)
-    # Preserve Excel date/number types and every column; do not re-sniff an intermediate CSV.
     source=work/'uploaded.json'
     df.to_json(source,orient='table',date_format='iso',index=False,force_ascii=False)
     schema_path=project/"plugins"/"analyze_uploaded_data.yaml"
